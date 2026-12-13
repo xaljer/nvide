@@ -20,10 +20,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: ubuntu-22.04
-            label: ubuntu-2204
           - os: ubuntu-24.04
             label: ubuntu-2404
+          - os: ubuntu-26.04
+            label: ubuntu-2604
           - os: macos-latest
             label: macos
     runs-on: ${{ matrix.os }}
